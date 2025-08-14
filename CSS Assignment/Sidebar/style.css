@@ -1,0 +1,195 @@
+/* ----------CSS-Path-------- */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* -----------Container----------- */
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+/* ------------Main sidebar ----------- */
+.sidebar {
+    width: 25%;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: scroll;
+}
+
+.sidebar .card-01 {
+    width: 90%;
+    height: 20vh;
+    background: lightcyan;
+    margin: 0px auto;
+    box-shadow: 1px 1px 4px gray;
+    line-height: 24px;
+}
+
+.sidebar .card-01 h3 {
+    background: lightskyblue;
+    padding: 3px;
+}
+
+/* ---------card-02--------- */
+.card-02 {
+    width: 90%;
+    height: 32vh;
+    background: lightcyan;
+    margin: 0px auto;
+    box-shadow: 1px 1px 4px gray;
+}
+
+.card-02 h3 {
+    background: lightskyblue;
+    padding: 3px;
+}
+
+.img-1-contect-1 {
+    width: 100%;
+    display: flex;
+    padding: 20px 10px;
+    gap: 20px;
+    margin-left: 25px;
+}
+
+.img-1 img {
+    width: 40px;
+}
+
+.contect-1 {
+    width: 40%;
+}
+
+/* Second Card  */
+.img-2-contect-2 {
+    width: 100%;
+    display: flex;
+    padding: 10px 7px;
+    gap: 20px;
+    margin-left: 25px;
+}
+
+.img-2 img {
+    width: 40px;
+}
+
+.contect-2 {
+    width: 40%;
+}
+
+/* Three Card */
+.card-03 {
+    width: 90%;
+    height: 37vh;
+    background: lightcyan;
+    margin: 0px auto;
+    box-shadow: 1px 1px 4px gray;
+    line-height: 25px;
+
+}
+
+.card-03 h3 {
+    background: lightskyblue;
+    padding: 3px;
+    margin-bottom: 1rem;
+}
+
+/* Four Card */
+/* Four  */
+.card-04 {
+    width: 90%;
+    height: 50vh;
+    background: lightcyan;
+    margin: 0px auto;
+    box-shadow: 1px 1px 4px gray;
+    line-height: 24px;
+}
+
+.card-04 h3 {
+    background: lightskyblue;
+    padding: 3px;
+    margin-bottom: 10px;
+}
+/* card-05 */
+.card-05{
+    width: 90%;
+    height: 20vh;
+    background: lightcyan;
+    margin: 0px auto;
+    box-shadow: 1px 1px 4px gray;
+    line-height: 24px;
+}
+.card-05 h3{
+    background: lightskyblue;
+    padding: 3px;
+}
+.image{
+    display: flex;
+    padding: 10px;
+    text-align: center;
+}
+.image img{
+    width: 50%;
+}
+/* three-cards */
+.container-three-card{
+    width: 75%;
+}
+.three-cards{
+   
+    margin-top: 30px;
+    margin-left: 10px;
+    display: flex;
+    gap: 20px;
+}
+.card-three-one{
+    width: 300px;
+    height: 350px;
+    background-color: lightcyan;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px;
+    margin-bottom: 30px;
+}
+.card-three-one img{
+    width: 40%;
+    border-radius: 50%;
+    padding-bottom: 20px;
+}
+.card-three-one button{
+    padding: 0.6rem 4rem;
+    background: lightskyblue; 
+    border: none;
+    border-radius: 8px;
+    box-shadow: 1px 1px 10px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.box{
+    width: 80%;
+    height: 25vh;
+    background: lightskyblue;
+    margin: 0px auto; 
+    text-align: center;
+    box-shadow: 1px 1px 10px;
+    border-radius: 10px;
+}
+.box h2{
+    padding:14px 0px;
+}
+.box p{
+    width: 70%;
+    margin: 0px auto;
+    opacity: 80%;
+}

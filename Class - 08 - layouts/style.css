@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* .main{
+    border: 1px solid;
+    width: 100%;
+    height: 100vh;
+    flex-wrap: wrap;
+} */
+/* .cards{
+    border: 1px solid #333;
+    display: inline-block;
+    width: 300px;
+    height: 350px;
+    padding: 20px;
+    margin: 100px 10px; */
+    /* border-radius: 1em 2em 1em 2em / 2em 1em 2em 1em; */
+    /* border-radius: 80px 40px; */
+    /* border-radius: 15px 50px 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    box-shadow: 1px 1px 7px gray; */
+    /* overflow: auto; */
+/* } */
+/* .container{
+    width: fit-content;
+    margin: 0px auto ;
+} */
+/* img{
+    display: block; 
+    width: 60px;
+    margin: 0px auto;
+    box-shadow: 1px 1px 10px gray;
+    border-radius: 50%;
+} */
+/* h2{
+    padding: 20px 0px;
+    font-size: 27px;
+    
+    text-shadow: 1px 1px 6px gray;
+} */
+/* p{
+    color: black;
+    opacity: 80%;
+    font-size: 17px;
+    text-align: justify;
+    text-shadow: 1px 1px 4px gray;
+} */
+/* p::first-letter{ */
+    /* font-size: 20px; */
+    /* border: 1px solid #330; */
+    /* color:blue; */
+/* } */
+
+.conatiner{
+    width: 300px;
+    height: 300px;
+    background: gainsboro;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 5rem;
+    filter:blur(10px);
+    left: 10rem;
+    z-index: 1;
+    opacity: 80%;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background: #560;
+    border-radius: 50%;
+    position: absolute;
+    left: 13rem;
+}
+
+
+

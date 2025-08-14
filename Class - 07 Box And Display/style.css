@@ -1,0 +1,104 @@
+/* div{ */
+/* width: 300px; */
+/* min-width: 250px; */
+/* max-width: 250px; */
+/* margin: 0px auto;
+    border: 20px solid #333;
+    border-image: url('./img/laptop\ cover.webp') 30 round; */
+/* } */
+/* ul{
+    list-style-type: none;
+    display: inline;
+    margin: 0px 12px;
+}
+span{
+    display: block;
+
+} */
+
+/* button:active{
+    background: #000;
+    color: #fff;
+} */
+/* button{
+    background: #000;
+    color: #fff;
+    cursor: pointer; */
+/* display: none; */
+/* visibility: hidden;
+} */
+/* img{
+    width: 40%;
+    border: 2px solid #333;
+    box-shadow: 1px 2px 3px gray;
+} */
+/* ------------------------------------------------------------------------------ */
+div {
+    border: 1px solid brown;
+    border-radius: 10px;
+}
+
+div>h1 {
+    display: inline-block;
+    width: 50px;
+
+}
+
+.header {
+    border-top: 0px;
+    border-right: 0px;
+    border-left: 0px;
+    border-bottom: 0.5px solid black;
+    width: 100%;
+    color: blueviolet;
+    margin-bottom: 40px;
+    padding: 10px;
+    display: inline;
+}
+
+.header>h1 {
+    display: inline;
+    margin: 0px 8px 0px 0px;
+}
+.header ul {
+    display: inline;
+    gap:30px;
+    
+}
+.header li{
+    display: inline;
+    margin: 30px;
+}
+
+/* img {
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+} */
+
+button {
+    /* visibility: hidden; */
+    /* display: none; */
+    box-shadow: 1px 1px 2px gray;
+    cursor: pointer;
+    border: none;
+    border-radius: 20px;
+    background-color: aqua;
+    color: red;
+    margin-left: 100px;
+    width: 100px;
+    height: 40px;
+}
+
+button:active {
+    background: #000;
+    color: white;
+
+}
+
+select {
+    cursor: pointer;
+    border: none;
+    color: red;
+    width: 60px;
+}
